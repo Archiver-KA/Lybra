@@ -1,15 +1,13 @@
 
 # 🎧 Lybra
 
-Lybra is the rebranded continuation of Ecoute, a live transcription tool that keeps the user's microphone (You) and Chrome audio (Partner) on separate capture streams.
+![Lybra Meet AI](assets/lybra-cover.png)
 
-## Sponsored By: Recall.ai - Meeting Transcription API
-
-If you’re working with speech detection or transcription for meetings, consider checking out [Recall.ai](https://www.recall.ai/product/meeting-transcription-api/?utm_source=github&utm_medium=sponsorship&utm_campaign=lybra), an API that works with Zoom, Google Meet, Microsoft Teams, and more. Recall.ai diarizes by pulling the speaker data and separate audio streams from the meeting platforms, which means 100% accurate speaker diarization with actual speaker names and speaker emails.
+Lybra is a live transcription tool that keeps the user's microphone (You) and Chrome audio (Partner) on separate capture streams.
 
 ## 📖 Demo
 
-https://github.com/user-attachments/assets/5616421f-838d-439f-8b15-0df7b8d33459
+[Watch the Lybra demo on YouTube](https://youtu.be/gsEoCByOhdc)
 
 Lybra is designed to help users in their conversations by providing live transcriptions.
 
