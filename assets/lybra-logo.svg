@@ -1,0 +1,21 @@
+<svg width="167" height="167" viewBox="0 0 167 167" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<use xlink:href="#stroke0_2036_5" fill="#F4F55B"/>
+<use xlink:href="#stroke0_2036_5" fill="url(#paint0_radial_2036_5)"/>
+<use xlink:href="#stroke0_2036_5" fill="url(#paint1_radial_2036_5)"/>
+<use xlink:href="#stroke0_2036_5" fill="url(#paint2_radial_2036_5)"/>
+<defs>
+<radialGradient id="paint0_radial_2036_5" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(58.9521 95.216) rotate(-13.763) scale(94.5843)">
+<stop stop-color="#415900"/>
+<stop offset="1" stop-color="#314100" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="paint1_radial_2036_5" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(66.3909 83.314) rotate(-175.737) scale(102.567)">
+<stop offset="0.732292" stop-color="#F5FFAA" stop-opacity="0"/>
+<stop offset="1" stop-color="#F7FFA5"/>
+</radialGradient>
+<radialGradient id="paint2_radial_2036_5" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(189.502 108.048) rotate(-154.182) scale(210.516)">
+<stop offset="0.565625" stop-color="#314001" stop-opacity="0"/>
+<stop offset="1" stop-color="#324201"/>
+</radialGradient>
+<path id="stroke0_2036_5" d="M83.5 0C129.616 2.5312e-06 167 37.3842 167 83.5L166.993 84.5791C166.415 130.198 129.256 167 83.5 167L82.4209 166.993C36.8024 166.415 -1.48859e-06 129.256 0 83.5C2.01578e-06 37.3842 37.3842 -2.01578e-06 83.5 0ZM83.5 42.1787C60.6789 42.1787 42.1787 60.679 42.1787 83.5L42.1924 84.5664C42.758 106.895 61.0355 124.821 83.5 124.821C105.965 124.821 124.242 106.895 124.808 84.5664L124.821 83.5L124.808 82.4336C124.242 60.1054 105.965 42.1787 83.5 42.1787Z"/>
+</defs>
+</svg>

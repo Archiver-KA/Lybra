@@ -1,0 +1,18 @@
+__pycache__/
+*.wav
+keys.py
+.venv/
+
+# Local credentials and user-specific profile data
+.env
+.env.*
+!.env.example
+*.dpapi
+*.pt
+Profile*.txt
+!Profile.sample.txt
+
+# Local tooling configuration and interview notes
+.mcp.json
+REui_License.md
+Suggestion_*.md

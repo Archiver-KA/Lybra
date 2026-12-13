@@ -1,0 +1,17 @@
+# Lybra candidate profile template
+# Replace these placeholders with facts you are comfortable using in suggestions.
+
+Name: [Your preferred name]
+Professional title: [Your current title]
+Areas of focus: [Your skills, domains, and technologies]
+
+Relevant experience:
+- [A verifiable role, project, or responsibility]
+- [A concrete result you can support with evidence]
+
+Target role: [Role title]
+Target role description: [Paste the job description here as context only]
+
+Use only the profile facts above and details provided in the conversation. Do not
+infer experience from the target role description or invent credentials, dates,
+achievements, availability, rates, or tools.
